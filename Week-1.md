@@ -1,0 +1,3 @@
+- We discussed project ideas using the lucid chart website. 
+- [LucidChart Link](https://lucid.app/lucidchart/c1bae29a-7496-4df3-9400-a4aba59a6bb7/edit?invitationId=inv_f288b1e7-cc25-4e06-987a-15ae5177146f)
+- Ultimately we decided to go with Drom soccer park website which will help keep track of cage times, bookings, staff and customers.
